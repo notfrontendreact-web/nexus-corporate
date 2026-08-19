@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #080C14;
+    color: #F3F4F6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-luxury {
+    letter-spacing: -0.02em;
+  }
+
+  .font-latin-luxury {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+/* 3D Perspective and Book Flip Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.perspective-2000 {
+  perspective: 2000px;
+}
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Luxury Glow and Gold Borders */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FDF0CD 0%, #D4AF37 40%, #AA7C11 80%, #F5DE88 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 25px -5px rgba(212, 175, 55, 0.25), inset 0 0 15px -5px rgba(212, 175, 55, 0.15);
+}
+
+.gold-subtle-glow {
+  box-shadow: 0 4px 30px rgba(212, 175, 55, 0.08);
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0B111E;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8C6D1F, #D4AF37, #8C6D1F);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #DFBA52;
+}
+
+/* Noise & Texture effects */
+.bg-mesh-luxury {
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(212, 175, 55, 0.08) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(30, 58, 138, 0.15) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, rgba(212, 175, 55, 0.06) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(15, 23, 42, 0.8) 0px, transparent 50%);
+}
+
+@keyframes floatSmoke {
+  0% { transform: translateY(0px) scale(1); opacity: 0.15; }
+  50% { transform: translateY(-15px) scale(1.05); opacity: 0.25; }
+  100% { transform: translateY(0px) scale(1); opacity: 0.15; }
+}
+
+.animate-smoke {
+  animation: floatSmoke 10s ease-in-out infinite;
+}
+

@@ -1,0 +1,8 @@
+{
+  "name": "سایت شرکتی لوکس لوتوس",
+  "description": "پرتال شرکتی لوکس با گالری تصاویر، سیستم مقالات ورق‌خور و انیمیشنی، منوی افقی کتابی و پنل مدیریت جامع",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
